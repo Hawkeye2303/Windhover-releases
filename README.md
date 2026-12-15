@@ -17,12 +17,28 @@
 This page holds Windhover's releases: the installer, its checksum and its signature. Windows 10
 or 11 (64-bit). Free, MIT licence.
 
+## New in 1.0.1
+
+- **The price check is Ctrl+D** (was Ctrl+Alt+D, which let the game's own Inspect prompt cover
+  small items). If you used Ctrl+Alt+D, it moves to Ctrl+D by itself once.
+- **Fairer exchange prices:** an item's price comes from all its markets that hour, weighted by
+  how much was traded, not from one thin market.
+- **The Regex tabs open at once.**
+- **Find upgrades, redesigned:** three parts (your item, what to look for, the results) that
+  rearrange to fit the window; stats measured on the item as you wear it; a stat at its cap
+  searched as a floor.
+- **Path of Building 0.25 and 0.26** (PoE2 1.0) are supported.
+- **Windhover quits faster**, and the optional browser extension now works with the installed
+  program (Settings → Browser extension).
+- **New-look drop-downs** in every theme.
+- **Yule, a Christmas theme**, with snow, garlands and wreaths ([Themes](#themes)).
+
 ## A quick look
 
 <p align="center">
-  <img src="images/overlay.png" width="386" alt="The map overlay">
+  <img src="images/overlay.png" width="482" alt="The map overlay, full and minimised">
 </p>
-<p align="center"><em>The map overlay: the running map, its timer, and your session at a glance.</em></p>
+<p align="center"><em>The map overlay: the running map, its timer and your session; minimised, just the timer.</em></p>
 
 <table>
   <tr>
@@ -30,15 +46,23 @@ or 11 (64-bit). Free, MIT licence.
     <td width="50%"><img src="images/build-compare.png" alt="The build comparison"></td>
   </tr>
   <tr>
-    <td><em>Price check (Ctrl+Alt+D): the item's stats as search filters, the cheapest listings and an estimate.</em></td>
-    <td><em>Build comparison (Ctrl+Alt+B): what an item would change for your build, slot by slot.</em></td>
+    <td><em>Price check (Ctrl+D): the item's stats as search filters, the cheapest listings and an estimate.</em></td>
+    <td><em>Build comparison (Ctrl+Alt+B): what the item would change for your build, slot by slot.</em></td>
   </tr>
 </table>
+
+<p align="center">
+  <img src="images/exchange.png" width="440" alt="The currency exchange window">
+</p>
+<p align="center"><em>Currency exchange (Ctrl+Alt+E): the last hour's rates from GGG's own exchange data.</em></p>
+
+<img src="images/session.png" alt="The Session page">
+<p align="center"><em>The Session page: your maps, their times and where the time went.</em></p>
 
 <img src="images/find-upgrades.png" alt="Find upgrades on the Build page">
 <p align="center"><em>Find upgrades: which stats help your build most, one trade search, and every listing measured against your gear.</em></p>
 
-<img src="images/runs-loot.png" alt="The Runs page with loot and profit">
+<img src="images/runs-loot.png" alt="The Runs page with a run's loot open">
 <p align="center"><em>The Runs page: every map with its time, the loot you logged, its costs and the profit.</em></p>
 
 <img src="images/regex-builder.png" alt="The waystone regex builder">
@@ -46,9 +70,6 @@ or 11 (64-bit). Free, MIT licence.
 
 <img src="images/regex-saved.png" alt="The Saved page">
 <p align="center"><em>The Saved page: your regexes as cards, in the order of the in-game wheel (Ctrl+Alt+R).</em></p>
-
-<img src="images/themes.png" alt="The overlay in the Gold, Blue and Violet themes">
-<p align="center"><em>Three themes: Gold, Blue and Violet, for the main window and the in-game windows separately.</em></p>
 
 The pictures use made-up runs, builds and prices.
 
@@ -61,8 +82,8 @@ The pictures use made-up runs, builds and prices.
 - Your runs stay on your PC; maps played while Windhover was closed (up to 7 days) are added at the next start.
 
 **Price checks**
-- **Ctrl+Alt+D** on an item: its stats as search filters, one trade search, the cheapest listings and an estimate. A magic or white item is compared with items of its own rarity (one click turns that off).
-- Currency, runes, omens and other stackables are priced from GGG's own Currency Exchange data.
+- **Ctrl+D** on an item: its stats as search filters, one trade search, the cheapest listings and an estimate. A magic or white item is compared with items of its own rarity (one click turns that off).
+- Currency, runes, omens and other stackables are priced from GGG's own Currency Exchange data, across all of an item's markets.
 - A currency exchange window (**Ctrl+Alt+E**) with the last hour's rates.
 
 **Your build**
@@ -78,6 +99,58 @@ The pictures use made-up runs, builds and prices.
 - Saved regexes, and an in-game wheel (**Ctrl+Alt+R**) that copies one with a click.
 
 Also: **F5** takes you to your hideout. Every hotkey can be changed, or switched off, in Settings → Hotkeys.
+
+## Themes
+
+Four themes. Settings → Appearance picks one for the **main window** and one for the
+**in-game windows**, separately, and applies it at once.
+
+<table>
+  <tr>
+    <td width="50%"><img src="images/theme-gold.png" alt="The Gold theme"></td>
+    <td width="50%"><img src="images/theme-blue.png" alt="The Blue theme"></td>
+  </tr>
+  <tr>
+    <td><em><b>Gold</b>, the default: warm and quiet, gold on near-black, a menu on the left.</em></td>
+    <td><em><b>Blue</b>: cool and crisp, rounded cards on deep navy and a slim icon bar.</em></td>
+  </tr>
+  <tr>
+    <td><img src="images/theme-violet.png" alt="The Violet theme"></td>
+    <td><img src="images/theme-yule.png" alt="The Yule theme"></td>
+  </tr>
+  <tr>
+    <td><em><b>Violet</b>: dusky and ornate, engraved plates and a menu along the top.</em></td>
+    <td><em><b>Yule</b>: Christmas. Pine green, a velvet-red menu, snow and lights.</em></td>
+  </tr>
+</table>
+
+**Yule** goes all out: snow falls over the main window, garlands with bows, baubles and lights
+hang across its top and lie on every in-game window, the Session figures and the price
+estimate are wrapped as presents, the logo wears a Santa hat, and the minimised overlay and
+the regex wheel sit inside a wreath.
+
+<p align="center">
+  <img src="images/yule-popups.png" width="644" alt="The build comparison and the currency exchange in Yule">
+</p>
+<p align="center"><em>Every in-game window gets its garland; clicks go straight through it.</em></p>
+
+<table>
+  <tr>
+    <td width="58%"><img src="images/yule-ingame.png" alt="The overlay in Yule, full and minimised in its wreath"></td>
+    <td width="42%"><img src="images/yule-wheel.png" alt="The regex wheel in its wreath"></td>
+  </tr>
+  <tr>
+    <td><em>The overlay with its garland, and minimised: the logo in its hat, inside a wreath.</em></td>
+    <td><em>The regex wheel (Ctrl+Alt+R) in its wreath.</em></td>
+  </tr>
+</table>
+
+Yule's snow and twinkling lights stop while the game is in front, so they never cost the game
+anything; over the game the decorations stand still (an opt-in lets the lights twinkle in town
+and your hideout). Each part can be switched off in Settings → Appearance.
+
+<img src="images/settings-appearance.png" alt="Settings, Appearance">
+<p align="center"><em>Settings → Appearance: one theme for the main window, one for the in-game windows.</em></p>
 
 ## Installing
 
