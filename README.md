@@ -97,11 +97,14 @@ your data too (**Keep my data** comes first).
 
 ## First steps
 
-At the first start a short setup walks you through it:
+At the first start a short setup walks you through it (started while the game is in front,
+Windhover shows a notification, "Windhover is ready", instead of a window over the game: click it):
 1. **Game data:** download the trade data and item names (about a minute; it carries on in the
    background while you go on).
 2. **League:** pick the league you play.
-3. **Character names**, **Path of Building** (if you use it) and **your hotkeys**.
+3. **The game's log** (`Client.txt`): found by itself in Steam's libraries, the Epic Games
+   Launcher or the standalone client's folder; if not, choose it.
+4. **Character names**, **Path of Building** (if you use it) and **your hotkeys**.
 
 Every step can be skipped; Settings → Appearance → "Run the setup again" brings it back.
 Then start Path of Exile 2 and press **Ctrl+Alt+O** in the game to show the overlay.
@@ -111,7 +114,9 @@ Windhover sits in the tray (the gold logo near the clock); its menu opens the ma
 ## Updates
 
 Windhover checks this page for a newer version once a day when it starts: one request to
-GitHub, nothing else. When there is one, **About → Download and install** fetches it, checks its
+GitHub, nothing else. When there is one, a banner at the top of the main window and one Windows
+notification (never while the game is in front) say so; **Download and install** (on the banner
+or on the About page) fetches it, checks its
 signature and checksum, installs it over the old one and starts Windhover again. Your data stays.
 You can switch the daily check off on the About page and check by hand instead.
 
