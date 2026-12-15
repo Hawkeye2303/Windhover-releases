@@ -120,6 +120,10 @@ or on the About page) fetches it, checks its
 signature and checksum, installs it over the old one and starts Windhover again. Your data stays.
 You can switch the daily check off on the About page and check by hand instead.
 
+If **Check for updates** says "certificate verify failed: unable to get local issuer
+certificate" (Windhover 1.0.0.1 and older, on some PCs), download the newest installer from
+this page and run it once by hand. Your data is kept, and updates work from then on.
+
 ## What it reads and sends
 
 Windhover is built to stay within Grinding Gear Games' Terms of Use and their policy for
