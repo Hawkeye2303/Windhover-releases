@@ -130,7 +130,7 @@ estimate are wrapped as presents, the logo wears a Santa hat, and the minimised 
 the regex wheel sit inside a wreath.
 
 <p align="center">
-  <img src="images/yule-popups.png" width="644" alt="The build comparison and the currency exchange in Yule">
+  <img src="images/yule-popups.png" alt="The build comparison and the currency exchange in Yule">
 </p>
 <p align="center"><em>Every in-game window gets its garland; clicks go straight through it.</em></p>
 
