@@ -6,8 +6,8 @@
 
 <p align="center">
   A Path of Exile 2 overlay for Windows that tracks your maps, prices your items,
-  compares gear with your Path of Building build and writes your search regexes,
-  all while staying within GGG's rules.
+  compares gear with your Path of Building build and writes your search regexes.
+  Built around GGG's rules for third-party tools.
 </p>
 
 <p align="center">
@@ -199,8 +199,8 @@ this page and run it once by hand. Your data is kept, and updates work from then
 
 ## What it reads and sends
 
-Windhover is built to stay within Grinding Gear Games' Terms of Use and their policy for
-third-party tools:
+Windhover is built around Grinding Gear Games' rules for third-party tools. GGG approves
+no third-party tool, so no tool can promise you are safe; this is what Windhover does:
 
 - **Hotkeys work only while the game is the window in front.** Everywhere else your keys are left alone.
 - **One action per key press.** A hotkey sends at most one thing to the game (one item copy, or
@@ -209,9 +209,12 @@ third-party tools:
 - **It never reads the screen, the game's memory or the game's files.** No screenshots, no pixel
   reading, nothing injected into the game. From the game it reads only its log file
   (`Client.txt`), to track your maps.
-- **Trade requests only on your click or key press**, to `www.pathofexile.com`, with GGG's rate
-  limits followed and an honest name in every request. No background price checks, no live
-  searches. Item pictures come from GGG's `web.poecdn.com`.
+- **Price checks use the trade site's own search** (`www.pathofexile.com`), the way your browser
+  does. It isn't an official, documented API. Windhover searches only when you press the price
+  key or click, follows the limits the site sends in its answers, names itself in every request
+  and sends no login cookie. No background price checks, no live searches. Similar tools do the
+  same, but GGG can change its position at any time, so **use is at your own risk**. Item
+  pictures come from GGG's `web.poecdn.com`.
 - **Item names** from the community wiki (`www.poe2wiki.net`) and RePoE (`repoe-fork.github.io`),
   only when you click "Update item names" (the setup does it once).
 - **Updates** from GitHub, as described above.
