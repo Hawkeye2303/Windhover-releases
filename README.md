@@ -1,3 +1,5 @@
+> **Downloads and updates have moved to [github.com/Hawkeye2303/Windhover](https://github.com/Hawkeye2303/Windhover/releases).** Windhover 1.0.2 is the last release published here: installed copies update from the new place by themselves.
+
 <p align="center">
   <img src="images/logo.svg" width="96" alt="Windhover logo">
 </p>
@@ -7,15 +9,16 @@
 <p align="center">
   A Path of Exile 2 overlay for Windows that tracks your maps, prices your items,
   compares gear with your Path of Building build and writes your search regexes.
-  Built around GGG's rules for third-party tools.
+  One action per key press, no automated gameplay.
 </p>
 
 <p align="center">
-  <a href="https://github.com/Hawkeye2303/Windhover-releases/releases/latest"><b>Download the latest version</b></a>
+  <a href="https://github.com/Hawkeye2303/Windhover/releases/latest"><b>Download the latest version</b></a>
 </p>
 
-This page holds Windhover's releases: the installer, its checksum and its signature. Windows 10
-or 11 (64-bit). Free, MIT licence.
+Windhover's releases, its source code and its up-to-date README now live at
+[github.com/Hawkeye2303/Windhover](https://github.com/Hawkeye2303/Windhover). This page keeps the releases up to 1.0.2.
+Windows 10 or 11 (64-bit). Free and open source, MIT licence.
 
 ## New in 1.0.1
 
@@ -155,7 +158,7 @@ and your hideout). Each part can be switched off in Settings → Appearance.
 ## Installing
 
 1. Download `Windhover-<version>-setup.exe` from the
-   [latest release](https://github.com/Hawkeye2303/Windhover-releases/releases/latest).
+   [latest release](https://github.com/Hawkeye2303/Windhover/releases/latest).
 2. Run it. The installer isn't signed with a paid certificate, so Windows may show
    **"Windows protected your PC"**: click **More info**, then **Run anyway**.
 3. It installs for your Windows user only, without administrator rights, with a Start menu
@@ -186,8 +189,9 @@ Windhover sits in the tray (the gold logo near the clock); its menu opens the ma
 
 ## Updates
 
-Windhover checks this page for a newer version once a day when it starts: one request to
-GitHub, nothing else. When there is one, a banner at the top of the main window and one Windows
+Windhover checks its GitHub releases for a newer version once a day when it starts: one request
+to GitHub, nothing else. From 1.0.2 on that is [github.com/Hawkeye2303/Windhover](https://github.com/Hawkeye2303/Windhover/releases);
+1.0.0 to 1.0.1 check this page, find 1.0.2 here and move over with it. When there is one, a banner at the top of the main window and one Windows
 notification (never while the game is in front) say so; **Download and install** (on the banner
 or on the About page) fetches it, checks its
 signature and checksum, installs it over the old one and starts Windhover again. Your data stays.
@@ -195,26 +199,30 @@ You can switch the daily check off on the About page and check by hand instead.
 
 If **Check for updates** says "certificate verify failed: unable to get local issuer
 certificate" (Windhover 1.0.0.1 and older, on some PCs), download the newest installer from
-this page and run it once by hand. Your data is kept, and updates work from then on.
+the [latest release](https://github.com/Hawkeye2303/Windhover/releases/latest) and run it once by hand. Your data is kept, and updates work from then on.
 
 ## What it reads and sends
 
-Windhover is built around Grinding Gear Games' rules for third-party tools. GGG approves
-no third-party tool, so no tool can promise you are safe; this is what Windhover does:
+Windhover only acts when you press a key or click: one action per key press, no automated
+gameplay, and it keeps to the trade site's rate limits. Like other price-check tools, it uses
+the trade site's own search. As with every third-party tool, GGG doesn't officially endorse it.
+In detail:
 
 - **Hotkeys work only while the game is the window in front.** Everywhere else your keys are left alone.
 - **One action per key press.** A hotkey sends at most one thing to the game (one item copy, or
   the `/hideout` command), and only when you press it. Never from a timer, never from the log.
 - **One clipboard read per key press**, right after the copy. The clipboard is never watched.
-- **It never reads the screen, the game's memory or the game's files.** No screenshots, no pixel
-  reading, nothing injected into the game. From the game it reads only its log file
-  (`Client.txt`), to track your maps.
+- **It never reads the game's memory or the game's files**, and injects nothing into the game.
+  From the game it reads only its log file (`Client.txt`), to track your maps.
+- **The screen only with the Runeshape option on** (Settings → Hotkeys, under the price key;
+  off by default, since 1.0.2): once per press of the price key, one picture of the game
+  window's left part, where the Runeshape panel is. It stays in memory and is dropped after
+  the read.
 - **Price checks use the trade site's own search** (`www.pathofexile.com`), the way your browser
   does. It isn't an official, documented API. Windhover searches only when you press the price
   key or click, follows the limits the site sends in its answers, names itself in every request
-  and sends no login cookie. No background price checks, no live searches. Similar tools do the
-  same, but GGG can change its position at any time, so **use is at your own risk**. Item
-  pictures come from GGG's `web.poecdn.com`.
+  and sends no login cookie. No background price checks, no live searches. Item pictures come
+  from GGG's `web.poecdn.com`.
 - **Item names** from the community wiki (`www.poe2wiki.net`) and RePoE (`repoe-fork.github.io`),
   only when you click "Update item names" (the setup does it once).
 - **Updates** from GitHub, as described above.
